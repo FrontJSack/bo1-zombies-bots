@@ -55,4 +55,5 @@ More options (fire mode, window repair mode, buy mode, tags, Moon and Dead Ops A
 
 ## Credits
 
+I just forked the reee23463-debug to fix the issue with spawning into unplayable places with bots and without zombies. His repository [https://github.com/reee23463-debug/bo1-zombies-bots]
 Inspired by the BO2 Zombies bot mods. As far as I know, BO1 had bot mods for multiplayer but none for Zombies, so I wrote this from scratch.
